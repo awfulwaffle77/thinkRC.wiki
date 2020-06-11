@@ -1,4 +1,5 @@
-Welcome to the thinkRC wiki!
+# Welcome to the thinkRC wiki!
 
-Contents
+## Contents
+
 [Google](www.google.com)
