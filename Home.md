@@ -2,4 +2,3 @@
 
 ## Contents
 
-[Google](www.google.com)
